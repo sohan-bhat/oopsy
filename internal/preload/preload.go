@@ -1,6 +1,6 @@
 // Package preload installs Oopsy's Linux preload library, which copies a
 // mirrored file right before a program first writes into it in place. See
-// csrc/oopsy_preload.c for what it does and does not cover.
+// lib/oopsy_preload.c for what it does and does not cover.
 package preload
 
 import (
