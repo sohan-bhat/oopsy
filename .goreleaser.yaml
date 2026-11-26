@@ -1,5 +1,5 @@
 # GoReleaser builds the release archives. The release itself is created with
-# gh release create (see scripts/release.sh).
+# gh release create (see packaging/release.sh).
 version: 2
 project_name: oopsy
 

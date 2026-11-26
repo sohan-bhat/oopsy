@@ -1,8 +1,8 @@
 #!/bin/sh
 # Builds release archives with GoReleaser and publishes them with gh.
-# Usage: scripts/release.sh v0.2.0
+# Usage: packaging/release.sh v0.2.0
 set -eu
-tag="${1:?usage: scripts/release.sh vX.Y.Z}"
+tag="${1:?usage: packaging/release.sh vX.Y.Z}"
 cd "$(dirname "$0")/.."
 git tag -a "$tag" -m "$tag" 2>/dev/null || true
 git push origin "$tag"
